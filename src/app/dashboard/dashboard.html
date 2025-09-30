@@ -1,0 +1,120 @@
+<div class="p-4 px-10 sm:ml-64">
+  <div class="p-4">
+
+    <!-- Top 2-column Grid -->
+    <div class="grid grid-cols-2 gap-6 mb-6">
+      <!-- Left Column -->
+      <div class="flex flex-col gap-6">
+        <div class="grid grid-cols-2 gap-6">
+          <div class="flex h-row justify-between p-3 h-24 rounded-sm bg-gray-50 bg-card">
+            <div class="flex justify-between gap-3 w-full">
+              <div class="flex flex-col justify-between gap-3 px-3 py-5 w-fit">
+                <div class="bg-card-internal p-4 rounded-lg">
+                  <div [innerHTML]="Icons['customers']"></div>
+                </div>
+                <div>
+                  <h2 class="text-sm text-gray-500 dark:text-gray-400 font-semibold">Customers</h2>
+                  <h1 class="mt-2 text-3xl font-bold text-gray-800 dark:text-white/90">3,890</h1>
+                </div>
+              </div>
+              <div class="mt-auto w-fit rounded-lg mx-3 my-5">
+                <span
+                  class="inline-flex items-center px-2 py-1 text-xs font-medium text-red-700 bg-red-100 dark:bg-red-900/30 dark:text-red-400 rounded-full">
+                  ▼ 8.5%
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex h-row justify-between p-3 h-24 rounded-sm bg-gray-50 bg-card">
+
+            <div class="flex justify-between gap-3 w-full">
+              <div class="flex flex-col justify-between gap-3 px-3 py-5 w-fit">
+                <div class="bg-card-internal p-4 rounded-lg">
+                  <div [innerHTML]="Icons['orders']"></div>
+                </div>
+                <div>
+                  <h2 class="text-sm text-gray-500 dark:text-gray-400 font-semibold">Orders</h2>
+                  <h1 class="mt-2 text-3xl font-bold text-gray-800 dark:text-white/90">5,479</h1>
+                </div>
+              </div>
+
+              <div class="mt-auto w-fit rounded-lg mx-3 my-5">
+                <span
+                  class="inline-flex items-center px-2 py-1 text-xs font-medium text-green-700 bg-green-100 dark:bg-green-900/30 dark:text-green-400 rounded-full">
+                  ▲ 12.3%
+                </span>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+        <div class="flex flex-col justify-end rounded-sm bg-gray-50 bg-card h-row min-h-[350px]">
+          <div class="ps-8 mt-4">
+            <h1 class="text-white/90 text-lg font-bold">Most selling items</h1>
+          </div>
+          <div>
+            <app-columnchart></app-columnchart>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column -->
+      <div class="flex flex-col h-full gap-4">
+        <div class="flex-1 flex-col flex rounded-sm bg-gray-50 bg-card">
+          <div id="semi-circle-section" class="p-5 h-[80%] ">
+            <h1 class="text-white/90 text-lg font-bold">Most selling items</h1>
+            <p class="mt-1 text-sm font-semibold text-gray-500 dark:text-gray-400">Target you’ve set for each month</p>
+            <div>
+              <app-piechart></app-piechart>
+            </div>
+          </div>
+          <div class="flex my-4 gap-9 justify-center items-center">
+            <!-- Target -->
+            <div
+              class="flex flex-col justify-center items-center px-6 border-r border-gray-200 dark:border-gray-700 h-12">
+              <h2 class="text-sm text-gray-500 dark:text-gray-400 font-semibold">Target</h2>
+              <div class="mt-2 flex items-center gap-1">
+                <h1 class="text-xl font-bold text-gray-800 dark:text-white/90">$12.4k</h1>
+                <span class="text-green-500 font-semibold flex items-center gap-1">▲</span>
+              </div>
+            </div>
+
+            <!-- Revenue -->
+            <div
+              class="flex flex-col justify-center items-center px-6 border-r border-gray-200 dark:border-gray-700 h-12">
+              <h2 class="text-sm text-gray-500 dark:text-gray-400 font-semibold">Revenue</h2>
+              <div class="mt-2 flex items-center gap-1">
+                <h1 class="text-xl font-bold text-gray-800 dark:text-white/90">$12.4k</h1>
+                <span class="text-green-500 font-semibold flex items-center gap-1">▲</span>
+              </div>
+            </div>
+
+            <!-- Today -->
+            <div class="flex flex-col justify-center items-center px-6 h-12">
+              <h2 class="text-sm text-gray-500 dark:text-gray-400 font-semibold">Today</h2>
+              <div class="mt-2 flex items-center gap-1">
+                <h1 class="text-xl font-bold text-gray-800 dark:text-white/90">$12.4k</h1>
+                <span class="text-red-500 font-semibold flex items-center gap-1">▼</span>
+              </div>
+            </div>
+          </div>
+
+
+
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Full-Width Grid #1 (12 columns) -->
+    <div class="grid grid-cols-12 gap-6 mb-6">
+      <div class="col-span-12 flex h-row items-center justify-center h-24 rounded-sm bg-gray-50 bg-card"></div>
+      <div class="col-span-12 flex h-row items-center justify-center h-24 rounded-sm bg-gray-50 bg-card"></div>
+    </div>
+
+  </div>
+</div>

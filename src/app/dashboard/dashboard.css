@@ -1,0 +1,17 @@
+.h-row{
+  height: 200px;
+}
+.bg-card{
+  background-color: #171F2F;
+  border: 1px solid #1D2939;
+  border-radius: 20px !important;
+  /* height: 100%; */
+}
+.bg-card-internal{
+  background-color: #1D2939;
+  width: 55px;
+}
+#semi-circle-section{
+  background-color: #101828;
+  border-radius: 20px !important;
+}
